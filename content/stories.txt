@@ -1,0 +1,224 @@
+@A1|日常生活|The Empty Bowl|空空的碗
+My cat is very quiet today.|我的猫今天很安静。|be|very quiet 很安静
+She usually runs to the kitchen.|她平时都会跑去厨房。|third|run to 跑去
+There are two bowls by the door.|门边有两只碗。|there|by the door 在门边
+One is red and the other is blue.|一个红，一个蓝。|other|the other 另一个
+I put some food in the red bowl.|我往红碗里放了些食物。|some|some food 一些食物
+Now she is eating my breakfast instead!|结果她现在吃起了我的早餐！|ing|my breakfast 我的早餐
+@A1|城市出行|The Last Bus|末班车
+I work at a small hotel.|我在一家小旅馆工作。|article|a small hotel 一家小旅馆
+My shift ends at nine.|我九点下班。|at|at nine 在九点
+Two buses stop near the hotel.|旅馆附近有两班公交车停靠。|plural|near the hotel 旅馆附近
+The last bus is often late.|末班车常常迟到。|freq|often late 经常迟到
+Tonight I can see it already.|今晚我已经能看见它了。|modal|can see 能看到
+I grab my bag and run.|我抓起包就跑。|parallel|grab my bag 抓起我的包
+@A2|日常生活|A Recipe on the Phone|电话里的食谱
+Last night I tried to make soup.|昨晚我试着做汤。|past|last night 昨晚
+I wanted to surprise my mother.|我想给妈妈一个惊喜。|inf|want to 想要
+Her recipe was much shorter than mine.|她的食谱比我的短得多。|compare|much shorter 短得多
+I called her because the soup tasted strange.|我打电话给她，因为汤喝起来有点怪。|because|taste strange 尝起来很奇怪
+She asked me to read the last line.|她让我读最后一行。|ask|ask someone to 请某人做
+I had added sugar instead of salt.|我把盐错放成了糖。|pastperfect|instead of 而不是
+@A2|周末旅行|A Map in the Rain|雨中的地图
+We were walking home when the rain started.|开始下雨时，我们正往家走。|pastcont|walk home 走回家
+We ran into a little bookshop.|我们跑进一家小书店。|irregular|run into 跑进
+There was an old map on the wall.|墙上有张旧地图。|there|on the wall 在墙上
+The owner showed us our street.|店主在地图上给我们指出了住的那条街。|double|show someone something 给某人看某物
+It looked like a narrow path.|它看起来像一条小路。|look|look like 看起来像
+We stayed until the rain stopped.|我们待到雨停才走。|time|until the rain stopped 直到雨停
+@B1|演讲表达|A Pause on Stage|台上的停顿
+I used to fill every silence with a joke.|我过去一遇到冷场就讲笑话。|used|fill something with 用某物填满
+Last Friday I forgot what I wanted to say.|上周五我忘了自己想说什么。|indirect|what I wanted to say 我想说的话
+Instead of apologizing, I took a slow breath.|我没道歉，慢慢吸了一口气。|prepger|take a slow breath 慢慢吸气
+A woman who was sitting near the door leaned forward.|坐在门边的一位女士探身向前。|relative|lean forward 身体前倾
+By the time I spoke again, the room had gone quiet.|等我再开口，全场已经安静了。|pastperfect|go quiet 安静下来
+I have trusted pauses ever since.|从那以后我就相信停顿的力量了。|perfect|ever since 从那以后
+@B1|学习方法|The Voice Note Habit|语音日记
+For three months I have recorded a short message every night.|三个月来，我每晚都录一段简短的留言。|perfect|record a message 录一段留言
+I choose a moment that made me laugh.|我会选一个让我发笑的瞬间。|relative|make me laugh 让我发笑
+The hardest part is finding the right verb.|最难的部分是找到合适的动词。|super|the hardest part 最难的部分
+If I get stuck, I describe the action instead.|如果卡住了，我就换个说法描述这个动作。|if|get stuck 卡住
+Listening to old recordings helps me notice small changes.|听以前的录音能让我发现细微变化。|gerund|notice small changes 留意细微变化
+Now I can tell a story without translating every word.|现在我可以不用逐词翻译就讲出一个故事。|prepger|without doing 无需做某事
+@B2|城市观察|The Bench Experiment|长椅实验
+A row of benches was removed from our square last winter.|去年冬天，广场上的一排长椅被拆了。|passive|a row of 一排
+Although the square looked larger, people rarely stayed.|虽然广场显得更大了，人们却很少停留。|although|rarely stay 很少停留
+A neighbor suggested that the council bring back just one bench.|一位邻居建议市议会先放回一把长椅。|suggest|bring back 放回
+Within days, strangers who had never spoken were sharing newspapers.|没几天，从未交谈的陌生人就开始一起看报了。|pastperfect|within days 几天内
+What surprised me most was how quickly children joined them.|最让我吃惊的是，孩子们很快也加入了。|what|join someone 加入某人
+Had nobody spoken up, the square might have remained empty.|如果当初没人发声，广场可能还空着。|inversion|speak up 公开表达意见
+@B2|沟通表达|An Unsent Reply|没有发出的回复
+Having read the message twice, I was convinced my friend was upset.|消息读了两遍后，我确信朋友生气了。|having|be convinced 确信
+I drafted a reply that explained every decision I had made.|我写了一份回复，逐一解释了我做过的决定。|relative|draft a reply 起草回复
+Before sending it, I decided to call her.|发出去之前，我决定给她打个电话。|prepger|decide to 决定做
+It turned out that she had simply been in a hurry.|原来她当时只是赶时间。|pastperfect|in a hurry 匆忙
+If I had sent the reply, I would have created a problem.|我要是发了出去，反而会制造矛盾。|thirdif|create a problem 制造问题
+The less context we have, the more carefully we should listen.|我们知道的背景越少，越应该仔细倾听。|themore|listen carefully 仔细倾听
+@A1|入职介绍|My First Day|新同事报到
+Today is my first day at work.|今天是我第一天上班。|be|first day 第一天
+I am a sales assistant.|我是一名销售助理。|article|sales assistant 销售助理
+My manager shows me the office.|我的经理带我参观办公室。|double|manager 经理
+There are five people on our team.|我们团队有五个人。|there|team 团队
+We help customers with their orders.|我们帮助顾客处理订单。|present|orders 订单
+Our team leader is calling a client now.|我们的组长正在给客户打电话。|ing|team leader 组长
+@A1|联络信息|A New Contact|交换联系方式
+I meet a buyer at a trade show.|我在展会上遇到一位采购员。|article|trade show 展会
+She gives me her business card.|她把名片递给我。|double|business card 名片
+Her phone number is on the back.|她的电话号码在背面。|on|phone number 电话号码
+I have two email addresses.|我有两个邮箱地址。|plural|email addresses 邮箱地址
+One is for work and the other is personal.|一个工作用，另一个私人用。|other|personal 私人的
+She can send the price list to my work address.|她可以把价目表发到我的工作邮箱。|modal|price list 价目表
+@A1|办公设备|The Missing Key|找不到钥匙
+The printer is in the copy room.|打印机在复印室里。|be|printer 打印机
+I need some paper for a report.|我写报告需要一些纸。|some|report 报告
+The door is locked, so I call the front desk.|门锁着，于是我打电话给前台。|so|front desk 前台
+The receptionist usually keeps a spare key.|前台接待员通常留有一把备用钥匙。|freq|spare key 备用钥匙
+She opens the door for me.|她帮我开了门。|third|open the door 开门
+Now I can print my report.|现在我可以打印报告了。|modal|print 打印
+@A1|日程安排|A Free Room|空闲会议室
+We have a meeting at ten.|我们十点开会。|at|meeting 会议
+Our usual room is busy.|我们常用的房间有人用。|be|busy 被占用的
+There are two free rooms upstairs.|楼上有两个空房间。|there|free rooms 空闲房间
+One has a screen and the other has a whiteboard.|一间有屏幕，另一间有白板。|other|whiteboard 白板
+We need the screen for a video call.|我们开视频会议需要屏幕。|present|video call 视频通话
+I book the room and update the calendar.|我订好房间并更新日历。|parallel|update the calendar 更新日历
+@A1|零售收银|A Paper Receipt|一张纸质小票
+A customer brings three shirts to the counter.|一位顾客拿了三件衬衫到柜台。|plural|counter 柜台
+One shirt is on sale.|其中一件正在打折。|be|on sale 打折出售
+I check the price on the tag.|我核对标签上的价格。|on|price 价格
+The customer pays by card.|顾客刷卡付款。|third|pay by card 刷卡付款
+He asks for a paper receipt.|他要一张纸质小票。|article|paper receipt 纸质小票
+I put it in the bag and thank him.|我把小票放进袋里，向他道谢。|parallel|thank him 向他道谢
+@A1|商务接待|A Visitor at Noon|中午的访客
+Our guest arrives at noon.|我们的客人中午到。|at|guest 客人
+I meet her at the main entrance.|我在正门接她。|present|main entrance 正门
+She signs the visitor log.|她在访客登记簿上签字。|third|visitor log 访客登记簿
+I give her a name badge.|我递给她一张姓名牌。|double|name badge 姓名牌
+There is some coffee in the lounge.|休息室有咖啡。|some|lounge 休息室
+We can wait here for the director.|我们可以在这里等总监。|modal|director 总监
+@A2|商务邮件|One More Attachment|补发附件
+I sent the weekly update yesterday.|昨天我发了每周进展邮件。|irregular|weekly update 每周进展
+A colleague replied because the attachment was missing.|一位同事回信说没有附件。|because|attachment 附件
+She asked me to check the file name.|她让我检查文件名。|ask|file name 文件名
+I found two copies of the report.|我找到了两份报告。|plural|copies 副本
+I chose the newer one and added a short note.|我选了较新的那份并附上一段简短说明。|compare|short note 简短说明
+Next time I will attach the file before I write the email.|下次我要先加附件再写邮件。|time|attach the file 添加附件
+@A2|客户服务|A Damaged Parcel|破损的包裹
+A customer called about a damaged parcel.|一位顾客打来电话反馈包裹破损。|past|damaged parcel 破损的包裹
+I asked her to read the order number.|我请她念出订单号。|ask|order number 订单号
+She wanted a replacement because the box was wet.|她想换货，因为盒子湿了。|because|replacement 替换品
+We had only a few units left.|我们的存货仅剩几件。|few|units 件数
+I could send a new one that afternoon.|我当天下午就能补发一件。|modal|send 寄送
+She thanked me for solving the problem so quickly.|她感谢我这么快解决了问题。|prepger|solve the problem 解决问题
+@A2|会议沟通|A Shorter Call|把例会缩短
+Our Monday call used to last an hour.|我们周一的电话会过去要开一个小时。|used|last an hour 持续一小时
+This week we tried a shorter agenda.|本周我们试用了更短的议程。|past|agenda 议程
+Each speaker had two minutes to give an update.|每位发言人有两分钟汇报进展。|inf|give an update 汇报进展
+I took notes while everyone was talking.|大家讨论时，我在做记录。|pastcont|take notes 做记录
+We finished earlier than usual.|我们比平时更早结束。|compare|earlier than usual 比平常早
+I will share the minutes after the manager checks them.|经理核对完记录后，我会分享会议纪要。|time|minutes 会议纪要
+@A2|差旅报销|A Train Instead of a Flight|改乘火车
+My flight was canceled on Tuesday.|我周二的航班被取消了。|passive|flight 航班
+I decided to take the train to the conference.|我决定坐火车去参加会议。|inf|conference 大会
+The ticket was cheaper than the flight.|火车票比机票便宜。|compare|ticket 车票
+I kept the receipt for my expense report.|我保留了收据，用来填报销单。|irregular|expense report 报销单
+The hotel gave me a separate invoice.|酒店单独给我开了一张发票。|double|invoice 发票
+I can claim both expenses online.|我可以在线申请报销这两笔费用。|modal|claim expenses 申请报销费用
+@A2|物流配送|The Wrong Address|地址写错了
+We packed an order for a new store.|我们为一家新店打包了一笔订单。|past|order 订单
+The driver was loading the truck when I noticed a mistake.|司机正在装车时，我发现了一个错误。|pastcont|load the truck 装车
+The shipping label showed our old address.|运输标签上写着我们的旧地址。|past|shipping label 运输标签
+I asked the driver to wait a minute.|我请司机等一分钟。|ask|driver 司机
+We printed a new label and checked the postcode.|我们打印了新标签，又核对了邮编。|parallel|postcode 邮政编码
+The shipment reached the store before it closed.|货物在商店关门前送到了。|time|shipment 一批货物
+@A2|招聘面试|A Second Interview|第二轮面试
+We received twelve applications for the job.|我们收到了十二份求职申请。|plural|applications 申请
+The recruiter invited three candidates to an interview.|招聘人员邀请了三位候选人参加面试。|past|candidates 候选人
+One applicant had more experience than the others.|一名申请者比其他人经验更丰富。|compare|experience 经验
+She wanted to work from home twice a week.|她希望每周居家办公两次。|inf|work from home 居家办公
+We asked her to meet the team on Friday.|我们请她周五来见见团队。|ask|meet the team 与团队见面
+If the interview goes well, we will make an offer.|如果面试顺利，我们就会发出录用通知。|if|make an offer 发出录用通知
+@B1|产品测试|A Bug Before Launch|上线前的缺陷
+Our team has tested the new checkout page for a week.|团队已测试新版结账页一周了。|perfect|checkout page 结账页
+Yesterday a tester found a defect that affected mobile users.|昨天一名测试员发现了一个影响移动端用户的缺陷。|relative|defect 缺陷
+The discount disappeared when customers changed the delivery date.|顾客更改配送日期时，折扣就消失了。|time|discount 折扣
+We reproduced the issue by switching between two dates.|我们来回切换两个日期，复现了问题。|prepger|reproduce the issue 复现问题
+A fix was released to the test environment this morning.|今天上午，修复程序已发布到测试环境。|passive|test environment 测试环境
+If the final checks pass, we will sign off on the release.|如果最终检查通过，我们就会批准发布。|if|sign off on 正式批准
+@B1|市场营销|Two Headlines|两个广告标题
+We wanted to know which headline attracted more visitors.|我们想知道哪个标题能吸引更多访客。|indirect|headline 标题
+Our marketing team ran a small campaign last month.|市场团队上个月开展了一次小型推广活动。|irregular|campaign 营销活动
+One ad was shown to returning customers only.|其中一则广告只展示给老顾客。|passive|returning customers 回头客
+Although it received fewer clicks, it generated more sales.|尽管点击次数较少，它却带来了更多销售额。|although|clicks 点击次数
+Comparing the conversion rates helped us spot the difference.|对比转化率帮助我们看出了差异。|gerund|conversion rates 转化率
+Next time we will test both ads with the same audience.|下次我们会用同一批受众测试两则广告。|modal|audience 受众
+@B1|商务谈判|A Better Deal|一笔更划算的交易
+The supplier offered us a discount on a larger order.|供应商提出，如果订单量更大可以给我们折扣。|double|supplier 供应商
+We had already agreed on a strict budget.|我们此前已商定了严格的预算。|pastperfect|budget 预算
+Instead of asking for a lower price, we discussed payment terms.|我们没有继续压价，转而讨论付款条件。|prepger|payment terms 付款条件
+The supplier agreed to extend the deadline by a month.|供应商同意把期限延长一个月。|inf|extend the deadline 延长期限
+This gave us more flexibility than a small discount would have.|这比一笔小折扣带来的灵活性更大。|compare|flexibility 灵活性
+We signed the contract after both sides approved the change.|双方批准变更后，我们签订了合同。|time|contract 合同
+@B1|财务预算|The Hidden Cost|看不见的成本
+Our revenue has grown steadily since January.|一月份以来，我们的营收一直在稳步增长。|perfect|revenue 营收
+Yet our profit margin is lower than it was last year.|但我们的利润率比去年低。|compare|profit margin 利润率
+The accountant explained why our costs had risen.|会计解释了成本上升的原因。|indirect|accountant 会计
+We were paying for software that nobody used.|我们一直在为没人使用的软件付费。|relative|software 软件
+Canceling those subscriptions saved us money right away.|取消这些订阅立刻帮我们省下了钱。|gerund|subscriptions 订阅
+We will review every expense before we set the next budget.|在制定下一期预算前，我们会审查每一笔开支。|time|expense 支出
+@B1|采购库存|The Last Box|最后一箱库存
+By the time we checked the warehouse, we had sold our last box.|我们查看仓库时，最后一箱已经卖出去了。|pastperfect|warehouse 仓库
+The supplier who usually filled our orders was on holiday.|平常为我们供货的供应商正在休假。|relative|fill an order 供货
+Our purchasing team managed to find a local vendor.|采购团队设法找到了本地供应商。|inf|local vendor 本地供应商
+The unit price was higher, but the lead time was shorter.|虽然单价更高，但交货周期更短。|compare|lead time 交货周期
+A purchase order was approved that afternoon.|当天下午采购订单就获批了。|passive|purchase order 采购订单
+Now we avoid shortages by checking stock every Friday.|现在我们每周五检查库存，以免缺货。|prepger|stock 库存
+@B1|项目管理|A Deadline at Risk|有延期风险的项目
+We have reached the first milestone in our project.|我们已经达到了项目的第一个里程碑。|perfect|milestone 里程碑
+A dependency that we missed could delay the next phase.|一个被忽略的依赖项可能推迟下一阶段。|relative|dependency 依赖项
+Our designer cannot start until the client approves the draft.|设计师必须等客户批准草稿后才能开始。|time|draft 草稿
+I asked the project manager to clarify the scope.|我请项目经理明确项目范围。|ask|scope 范围
+We could reduce the risk by moving one task forward.|我们可以提前一项任务以降低风险。|prepger|reduce the risk 降低风险
+If we hear back today, the deadline will stay the same.|如果今天收到回复，截止日期就不用改。|if|deadline 截止日期
+@B2|跨区发布|A Phased Rollout|分批上线
+We had planned a global rollout before the pilot revealed a delay.|在试点暴露延迟问题之前，我们原本计划全球上线。|pastperfect|global rollout 全球上线
+Although the feature worked well locally, it slowed down overseas transactions.|尽管这一功能在本地运行良好，它却拖慢了海外交易。|although|feature 功能
+The regional leads recommended that we postpone the launch.|各地区负责人建议我们推迟上线。|suggest|postpone the launch 推迟上线
+Only markets that met the performance target were included in the first wave.|只有达到性能目标的市场被纳入了首批发布。|relative|performance target 性能目标
+Had we ignored the feedback, we might have lost key accounts.|要是当时忽略了反馈，我们可能已经失去了一些重要客户。|inversion|key accounts 重要客户
+What matters now is whether the fix works across all regions.|现在重要的是修复方案能否在所有地区生效。|what|across all regions 跨所有地区
+@B2|国际贸易|A Delay at Customs|清关延误
+A shipment bound for Singapore was held at customs last week.|上周，一批运往新加坡的货物在海关滞留。|passive|customs 海关
+The broker asked whether we had declared the full value of the goods.|报关代理询问我们是否申报了货物的全部价值。|indirect|broker 经纪人
+Having checked the invoice, we discovered a currency error.|核对发票后，我们发现币种填错了。|having|currency 币种
+The exporter provided a document that confirmed the correct amount.|出口商提供了确认正确金额的文件。|relative|exporter 出口商
+If the freight agent had noticed it earlier, we could have avoided storage fees.|货运代理若早点发现，就能省下仓储费。|thirdif|storage fees 仓储费
+We now verify every figure before submitting a declaration.|现在每次提交申报单前，我们都会核对所有数字。|prepger|declaration 申报单
+@B2|合同合规|The Missing Clause|遗漏的条款
+Our legal team noticed that the draft agreement lacked a confidentiality clause.|法务团队发现协议草案少了保密条款。|that|confidentiality clause 保密条款
+The consultant would have access to records that contained sensitive information.|这位顾问将能接触到包含敏感信息的记录。|relative|consultant 顾问
+We insisted that each contractor sign a separate agreement.|我们坚持要求每位承包商单独签署协议。|suggest|contractor 承包商
+No files could be shared until the review was complete.|在审查完成前，任何文件都不得共享。|passive|review 审查
+Although the process took longer, both parties welcomed the clarification.|尽管流程耗时更长，双方都欢迎这项澄清。|although|both parties 双方
+Defining responsibilities in advance reduced the risk of a dispute.|提前明确各方责任降低了争议风险。|gerund|dispute 争议
+@B2|战略增长|A Smaller Market|聚焦细分市场
+We used to measure growth by the number of new accounts.|我们过去通常用新增账户数衡量增长。|used|measure growth 衡量增长
+What the dashboard failed to show was how many customers left.|看板没有显示的是流失客户的数量。|what|dashboard 数据看板
+The more we spent on acquisition, the less we invested in retention.|我们花在获客上的钱越多，投在留客上的钱就越少。|themore|retention 客户留存
+A survey revealed that small retailers needed better support.|一项调查显示小型零售商需要更好的支持。|that|retailers 零售商
+By focusing on this segment, we improved customer loyalty.|聚焦这一细分市场后，我们提升了客户忠诚度。|prepger|customer loyalty 客户忠诚度
+Our market share has grown despite a smaller advertising budget.|尽管广告预算缩减，我们的市场份额仍在增长。|perfect|market share 市场份额
+@B2|融资投资|The Cash Flow Gap|现金流缺口
+Our sales had doubled before we applied for a loan.|申请贷款前，我们的销售额已经翻了一番。|pastperfect|loan 贷款
+Despite the growth, we needed cash to cover payroll.|尽管业务增长，我们仍需要现金支付工资。|inf|cover payroll 支付工资
+The bank asked how long our clients usually took to pay.|银行询问客户通常需要多久付款。|indirect|clients 客户
+Invoices that remained unpaid for months had put pressure on cash flow.|拖欠数月的账款给现金流带来了压力。|relative|cash flow 现金流
+Had we required a deposit, we might have borrowed less.|如果当时要求预付定金，我们可能会少借一些钱。|inversion|deposit 定金
+The loan was approved once we revised our forecast.|我们修改预测后，贷款就获批了。|passive|forecast 预测
+@B2|风险管理|A Backup Plan|备用方案
+Our factory relied on a single supplier for a critical component.|我们的工厂依靠一家供应商提供关键零件。|past|component 零部件
+When a storm disrupted production, we realized how vulnerable we were.|一场暴风雨扰乱生产后，我们才意识到自己多么脆弱。|indirect|production 生产
+If the disruption had lasted longer, we would have missed several deadlines.|如果中断得更久，我们就无法按时完成好几项任务。|thirdif|disruption 中断
+The board proposed that we qualify a second supplier.|董事会建议我们认证第二家供应商。|suggest|board 董事会
+Having compared the bids, we selected a partner closer to home.|比较报价后，我们选了一家离本地更近的合作伙伴。|having|bids 投标报价
+The extra cost is modest compared with the losses we could face.|与我们可能面临的损失相比，额外成本并不高。|modal|losses 损失

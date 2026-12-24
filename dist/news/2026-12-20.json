@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-20",
+  "title": "Nearly a Year of Sunshine in One Photo",
+  "zh": "一张照片，记录近一年的太阳轨迹",
+  "source": "NASA Science",
+  "published": "2026-12-19",
+  "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+  "lines": [
+    [
+      "How long did it take you to snap the last photo on your phone?",
+      "你上一次用手机拍照，花了多长时间？"
+    ],
+    [
+      "For one photographer in Russia, a single picture took three hundred and fifty-four days.",
+      "而在俄罗斯，一位摄影师拍一张照片就用了三百五十四天。"
+    ],
+    [
+      "On December nineteenth, NASA featured the work of Anna Milovanova as its Astronomy Picture of the Day.",
+      "十二月十九日，美国国家航空航天局将安娜·米洛瓦诺娃的作品选为「每日天文一图」。"
+    ],
+    [
+      "It shows how the sun's path across the sky changes with the seasons in Saint Petersburg.",
+      "照片展现了在圣彼得堡上空，太阳划过天空的轨迹如何随季节变化。"
+    ],
+    [
+      "The camera she used was a metal can divided into four sections.",
+      "她用的相机是一个内部分成四格的金属罐。"
+    ],
+    [
+      "Each section had a tiny hole that let light fall onto a piece of photographic paper.",
+      "每一格都有一个小孔，让光线照到里面的感光纸上。"
+    ],
+    [
+      "Imagine taking a picture of a busy street at night.",
+      "想象一下，你正在拍摄夜晚一条繁忙的街道。"
+    ],
+    [
+      "If you leave the shutter open for a few seconds, passing headlights can draw long lines of light.",
+      "如果让快门开上几秒，驶过的汽车前灯就能在照片上留下长长的光轨。"
+    ],
+    [
+      "Now imagine leaving the camera open for months, with the sun doing the drawing.",
+      "现在想象一下，让相机连续曝光几个月，换太阳来画这些线。"
+    ],
+    [
+      "The exposure began in February of twenty twenty-five and continued until January of twenty twenty-six.",
+      "这次曝光从二〇二五年二月开始，一直持续到二〇二六年一月。"
+    ],
+    [
+      "Day after day, sunlight traced a slightly different curve on the paper.",
+      "日复一日，阳光在感光纸上画出一道道略有不同的弧线。"
+    ],
+    [
+      "To read the picture, start at the center.",
+      "要看懂这张照片，可以先从中心看起。"
+    ],
+    [
+      "That's the point in the sky directly above the camera.",
+      "照片的中心对应着相机正上方的天空。"
+    ],
+    [
+      "The curved line that comes closest to that point marks the summer solstice, the longest day of the year there.",
+      "最靠近这一点的弧线，记录的是当地白昼最长的那一天，也就是夏至。"
+    ],
+    [
+      "Near the edge, the lowest arc marks the winter solstice, when the sun barely rises above the horizon in Saint Petersburg.",
+      "靠近边缘的那道最低的弧线记录的是冬至，这一天，圣彼得堡的太阳只比地平线高出一点。"
+    ],
+    [
+      "Why do the lines shift so much?",
+      "为什么这些弧线的位置会相差这么大？"
+    ],
+    [
+      "Earth spins on a tilted axis as it travels around the sun.",
+      "地球绕太阳公转时，也在绕着一根倾斜的地轴自转。"
+    ],
+    [
+      "In June, the northern half of our planet leans toward the sun.",
+      "六月，北半球向着太阳倾斜。"
+    ],
+    [
+      "In December, it leans away.",
+      "到了十二月，北半球则背向太阳倾斜。"
+    ],
+    [
+      "You can see the effect on a sunny day just by looking down.",
+      "在晴天，只要低头看看，你就能发现这种变化。"
+    ],
+    [
+      "In Saint Petersburg, the same streetlamp casts a much longer shadow at noon in winter than it does in summer.",
+      "在圣彼得堡，同一盏路灯在冬日正午投下的影子，比夏日正午长得多。"
+    ]
+  ],
+  "cuts": [
+    0.0,
+    4.09596,
+    10.45008,
+    18.2995,
+    24.91888,
+    30.04192,
+    36.19354,
+    40.161,
+    46.70312,
+    52.52571,
+    60.79204,
+    65.76867,
+    68.99275,
+    73.15671,
+    80.61666,
+    89.9207,
+    92.61105,
+    97.41996,
+    101.90079,
+    104.65771,
+    109.08833
+  ],
+  "duration": 117.00196,
+  "voice": "af_heart",
+  "quiz": [
+    [
+      6,
+      "How did light reach the paper inside the camera?",
+      "光线是怎样照到相机里的感光纸上的？",
+      [
+        "It passed through a tiny hole.",
+        "It came from a flash inside the can.",
+        "It passed through a glass lens."
+      ],
+      0,
+      "听到 a tiny hole，就能判断光线是穿过小孔照到感光纸上的。"
+    ],
+    [
+      14,
+      "Which path did the sun follow on the longest day of the year?",
+      "在白昼最长的那一天，太阳走的是哪条轨迹？",
+      [
+        "The one closest to the horizon.",
+        "The one along the edge of the picture.",
+        "The one closest to the center of the picture."
+      ],
+      2,
+      "that point 指前一句提到的画面中心。夏至这天，太阳的轨迹最靠近这一点。"
+    ],
+    [
+      21,
+      "How does the streetlamp's shadow change at noon from summer to winter?",
+      "从夏天到冬天，路灯正午的影子有什么变化？",
+      [
+        "It gets shorter.",
+        "It gets longer.",
+        "It stays the same length."
+      ],
+      1,
+      "抓住 a much longer shadow 和 in winter，就能听出冬天正午的影子更长。"
+    ]
+  ]
+}

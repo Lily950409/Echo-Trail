@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-22",
+  "title": "How Much Can You Trust Your Ears?",
+  "zh": "你有多相信自己的耳朵？",
+  "source": "MIT News",
+  "published": "2026-12-21",
+  "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+  "lines": [
+    [
+      "You hear a beep somewhere in your house.",
+      "家里不知哪里传来一声“嘀”。"
+    ],
+    [
+      "You walk into the kitchen, but halfway there, you stop.",
+      "你朝厨房走去，走到一半却停下了。"
+    ],
+    [
+      "What if the sound actually came from the hallway?",
+      "万一声音其实是从走廊传来的呢？"
+    ],
+    [
+      "That moment of doubt is at the heart of a new study from MIT.",
+      "麻省理工学院的一项新研究，关注的正是这一刻的迟疑。"
+    ],
+    [
+      "On Monday, researchers reported that people are surprisingly good at judging how much to trust their ears.",
+      "研究人员周一报告说，人们很擅长判断自己的耳朵有多可靠，表现好得出人意料。"
+    ],
+    [
+      "The team gave volunteers two listening tasks.",
+      "研究团队让志愿者完成两项听力任务。"
+    ],
+    [
+      "One was to figure out where a sound came from.",
+      "一项是辨别声音来自哪里。"
+    ],
+    [
+      "The other was to judge its pitch, or how high or low it sounded.",
+      "另一项是判断音高，也就是听起来声音有多高或多低。"
+    ],
+    [
+      "To find out how sure people were, the researchers asked them to bet money on their answers.",
+      "为了了解大家有多大把握，研究人员让他们用钱押注自己的答案。"
+    ],
+    [
+      "A correct bet earned them money, and a wrong one cost them money.",
+      "押对了能赢钱，押错了就会输钱。"
+    ],
+    [
+      "The team also trained computer models to do the same listening tasks.",
+      "研究团队还训练了计算机模型，让它们完成同样的听力任务。"
+    ],
+    [
+      "Imagine asking a computer to mark on a map where it thinks a sound came from.",
+      "想象一下，你让电脑在地图上标出它认为声音传来的位置。"
+    ],
+    [
+      "Now imagine it could shade in a whole area of possible locations.",
+      "再想象一下，它可以把声源可能所在的一整片区域涂上颜色。"
+    ],
+    [
+      "The more certain the computer was, the smaller that area would be.",
+      "电脑越有把握，涂色的区域就越小。"
+    ],
+    [
+      "That's roughly how the models expressed uncertainty.",
+      "这些模型大致就是这样表达不确定程度的。"
+    ],
+    [
+      "When the models narrowed down the possibilities, people tended to feel more confident, too.",
+      "当模型把可能的答案缩小到较小范围时，人们往往也更有把握。"
+    ],
+    [
+      "So what makes that beep so hard to track down?",
+      "那么，那声“嘀”为什么这么难定位呢？"
+    ],
+    [
+      "A simple beep can have just one frequency.",
+      "简单的一声“嘀”可能只有一种频率。"
+    ],
+    [
+      "Footsteps on gravel cover a wider range of frequencies, giving your ears more clues about direction.",
+      "踩在碎石路上的脚步声包含更多不同的频率，能为耳朵提供更多判断方向的线索。"
+    ],
+    [
+      "Next, the team wants to learn what happens when several sounds compete for our attention.",
+      "接下来，团队想了解几种声音同时吸引我们注意时会发生什么。"
+    ],
+    [
+      "The researchers also hope to explore a familiar challenge for language learners.",
+      "研究人员还希望探索一个语言学习者很熟悉的难题。"
+    ],
+    [
+      "How sure are you that you caught the right word in a noisy room?",
+      "在嘈杂的房间里，你有多大把握确定自己听对了那个词？"
+    ]
+  ],
+  "cuts": [
+    0,
+    2.85037,
+    6.92013,
+    10.54692,
+    15.63125,
+    23.08404,
+    26.93517,
+    30.74258,
+    35.83442,
+    42.20133,
+    47.01642,
+    52.74808,
+    58.64771,
+    64.12333,
+    69.06238,
+    73.22296,
+    79.68296,
+    83.17704,
+    86.84421,
+    94.64371,
+    101.16825,
+    107.37304
+  ],
+  "duration": 111.87296,
+  "voice": "af_heart"
+}

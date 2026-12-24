@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-19",
+  "title": "A Little More Optimism",
+  "zh": "美国消费者信心回升，购物仍谨慎",
+  "source": "University of Michigan",
+  "published": "2026-12-18",
+  "url": "https://isr.umich.edu/news-events/news-releases/sentiment-improves-while-uncertainty-keeps-consumers-cautious/",
+  "lines": [
+    [
+      "Imagine you are looking for a new refrigerator.",
+      "假设你正打算买一台新冰箱。"
+    ],
+    [
+      "You see a great deal at the store, but you are still worried about the cost of groceries.",
+      "商店里正好有很划算的优惠，可你依然担心日常买菜的开销。"
+    ],
+    [
+      "Would you take the deal today, or would you wait?",
+      "你会今天就买，还是再等等？"
+    ],
+    [
+      "That tension helps explain the latest news about American consumers.",
+      "这种纠结能帮我们理解有关美国消费者的最新消息。"
+    ],
+    [
+      "On Friday, the University of Michigan released the results of its December survey.",
+      "周五，密歇根大学发布了十二月份的调查结果。"
+    ],
+    [
+      "The survey tracks how people feel about their own finances and the economy around them.",
+      "这项调查跟踪人们对自身财务状况和整体经济的感受。"
+    ],
+    [
+      "Its consumer sentiment index rose by about five points from November.",
+      "消费者信心指数比十一月份上升了约五个点。"
+    ],
+    [
+      "It was the second month in a row that the index went up.",
+      "这是该指数连续第二个月上涨。"
+    ],
+    [
+      "The improvement showed up across different income groups and in different parts of the country.",
+      "不同收入群体以及美国各地的消费者信心都有所改善。"
+    ],
+    [
+      "So what gave shoppers a little more room in their budgets?",
+      "那么，是什么让购物者的预算稍微宽裕了一些呢？"
+    ],
+    [
+      "For one thing, drivers paid less for gasoline in December.",
+      "首先，十二月的汽油价格有所下降。"
+    ],
+    [
+      "Holiday sales also made it a better time to buy big items like household appliances.",
+      "假日促销也让现在成了购买家电等大件商品的好时机。"
+    ],
+    [
+      "Many shoppers, though, doubted that those special prices would last.",
+      "不过，许多购物者怀疑这些优惠价格能持续多久。"
+    ],
+    [
+      "And day to day expenses are still a concern.",
+      "日常开销依旧让人担心。"
+    ],
+    [
+      "For nine months in a row, at least half of the people surveyed brought up high prices on their own.",
+      "连续九个月，至少一半的受访者主动提到了物价高的问题。"
+    ],
+    [
+      "They said those prices were making it harder to maintain their standard of living.",
+      "他们说，高物价让维持原有生活水平变得更加困难。"
+    ],
+    [
+      "There was another interesting change in how people talked about the year ahead.",
+      "人们谈及未来一年时，还有一个有意思的变化。"
+    ],
+    [
+      "More people said they were unsure about future business conditions than said they expected bad times.",
+      "对未来商业环境拿不准的人，比预期情况会变差的人更多。"
+    ],
+    [
+      "Only eight percent expected good times for business over the next year.",
+      "只有百分之八的人预计未来一年商业形势会向好。"
+    ],
+    [
+      "So when you hear that confidence is rising, remember that refrigerator.",
+      "所以，当你听到信心在回升时，想想开头那台冰箱。"
+    ],
+    [
+      "Feeling better about a purchase and being ready to spend the money are two different things.",
+      "觉得买得更划算，和准备好掏钱，是两回事。"
+    ]
+  ],
+  "cuts": [
+    0.0,
+    3.76875,
+    9.80617,
+    13.43937,
+    19.22083,
+    25.82929,
+    32.39667,
+    38.14092,
+    42.42825,
+    48.68429,
+    52.87971,
+    57.57971,
+    64.99842,
+    70.18346,
+    74.02325,
+    80.83092,
+    86.57683,
+    91.95383,
+    99.21104,
+    104.69512,
+    110.17771
+  ],
+  "duration": 116.295,
+  "voice": "af_heart",
+  "quiz": [
+    [
+      7,
+      "What changed in December compared with November?",
+      "和十一月相比，十二月有什么变化？",
+      [
+        "Consumer confidence fell by five points.",
+        "Consumer confidence rose by about five points.",
+        "Consumer confidence stayed the same."
+      ],
+      1,
+      "听到 rose by about five points，说明消费者信心指数上升了约五个点。"
+    ],
+    [
+      13,
+      "Why were many shoppers still hesitant about the holiday deals?",
+      "为什么许多消费者面对节日优惠仍有顾虑？",
+      [
+        "They expected gasoline prices to rise.",
+        "They could only find deals on groceries.",
+        "They were unsure how long the lower prices would last."
+      ],
+      2,
+      "doubted ... would last 表示他们怀疑优惠价格能持续多久。"
+    ],
+    [
+      21,
+      "What does the refrigerator example help explain?",
+      "开头和结尾提到的冰箱说明了什么？",
+      [
+        "A good deal alone may not make someone ready to buy.",
+        "Shoppers are spending more on appliances than on food.",
+        "Most shoppers plan to replace their refrigerators soon."
+      ],
+      0,
+      "听到 two different things，注意区分觉得划算和愿意掏钱。"
+    ]
+  ]
+}

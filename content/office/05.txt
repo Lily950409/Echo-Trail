@@ -1,0 +1,17 @@
+Before we get too far into the rollout plan, can we back up a second? I'm not sure the pilot tells us what we think it does.|在深入讨论推广计划之前，能不能先往回退一步？我不确定试点结果能支持我们现在的判断。
+You're talking about the drop in support tickets? We went from forty a week to twenty-six. That's a pretty meaningful shift.|你指的是客服工单减少吗？从每周四十张降到了二十六张。这个变化可不小。
+On the face of it, absolutely. But we also moved the help link to the bottom of the page the day the pilot started.|光看数字，当然是。可就在试点启动当天，我们也把帮助链接移到了页面底部。
+You think people are still running into the same issues and just can't figure out how to reach us?|你觉得大家碰到的问题跟以前一样，只不过找不到联系我们的入口？
+I think that's one explanation we haven't ruled out. Have we looked at how many people actually finished setting up their accounts?|我觉得这种可能性还没排除。我们看过最终完成账号设置的人数吗？
+We have. The completion rate barely moved. But to be fair, we weren't expecting it to. The whole point was to take some pressure off support.|看过了。完成率几乎没变。不过说句公道话，我们原本也没指望它变化。整个项目就是为了减轻客服压力。
+Sure, and if we did that by making the instructions clearer, I'm all for it. If we did it by making help harder to find, that's a different story.|对。如果我们是通过把说明写清楚来减轻压力，我完全支持。可要是因为大家更难找到帮助，那就是另一回事了。
+I hear you. What I'm struggling with is how much more time we can reasonably ask for. We've already pushed this back twice.|我明白你的顾虑。我纠结的是，再要求延长多久才算合理。我们已经把这事推迟两次了。
+What if we left the new instructions in place and put the help link back where it was, just for half the people in the pilot?|要不保留新说明，只对一半试点用户把帮助链接放回原来的位置呢？
+And compare the two groups over the same stretch of time. I could get behind that, assuming we have enough traffic to learn anything.|然后在同一个时间段比较两组。只要流量足够得出有意义的结论，我可以支持。
+That's a fair caveat. Can we get someone from analytics to run the numbers before we put a date on it?|这个前提提得合理。我们能不能先找分析团队算一下，再定日期？
+I can ask Sam. In the meantime, what do I tell the team that's already lined up their launch materials?|我可以问问 Sam。那这期间，已经备好上线物料的团队那边，我怎么说？
+Tell them the copy's good to go. It's the placement of the link we're holding off on. Those decisions don't have to travel together.|告诉他们文案可以用了。我们暂缓的是链接位置的调整。这两件事不必绑在一起做决定。
+Okay, but I want to be careful about how we frame that. If we say the pilot was inconclusive, people are going to assume the writing didn't work.|好，不过措辞得注意。如果说试点没有定论，大家会以为改文案没效果。
+Then let's stick to what we know. Fewer people contacted support. We can't yet say which change drove that, or whether people found it easier to get started.|那就只说确定的事。联系客服的人少了。现在还不能断言是哪项改动造成的，也不能说用户上手更容易了。
+That's a much harder sentence to fit on a slide.|这句话想塞进一张幻灯片可难多了。
+It is. But it'll save us a much longer conversation three weeks from now.|是啊，但这样三周后咱们就能省去一场更长的解释。

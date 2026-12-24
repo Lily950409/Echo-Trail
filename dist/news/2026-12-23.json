@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-23",
+  "title": "Voyager One Is Sending Science Data Again",
+  "zh": "旅行者一号恢复传回科学数据",
+  "source": "NASA Science",
+  "published": "2026-12-22",
+  "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+  "lines": [
+    [
+      "Imagine sending a message on Monday morning and waiting until Wednesday for the earliest possible reply.",
+      "想象一下，周一早上发出一条消息，最早也得等到周三才有回音。"
+    ],
+    [
+      "That's how long it takes NASA to hear back from Voyager One.",
+      "美国宇航局给旅行者一号发指令，等到回复就得这么久。"
+    ],
+    [
+      "On December twenty-second, NASA announced that the spacecraft was sending science data again after a break of more than a month.",
+      "12 月 22 日，美国宇航局宣布，中断一个多月后，旅行者一号又开始传回科学数据了。"
+    ],
+    [
+      "The trouble began on November fourteenth, when two kinds of information stopped coming in.",
+      "问题始于 11 月 14 日，当天地面同时收不到两类信息了。"
+    ],
+    [
+      "One tells engineers how the spacecraft itself is doing.",
+      "一类让工程师了解探测器本身的运行状况。"
+    ],
+    [
+      "The other tells scientists about the space around it.",
+      "另一类让科学家了解探测器周围的太空环境。"
+    ],
+    [
+      "Yet the team could still pick up a radio signal.",
+      "不过，团队依然能接收到无线电信号。"
+    ],
+    [
+      "It was like tuning in to a radio station and hearing none of the programs.",
+      "这就像收音机调到了电台的频率，却听不到任何节目。"
+    ],
+    [
+      "For a clue, engineers turned to records of a similar problem from forty-five years ago.",
+      "为了寻找线索，工程师们翻出了 45 年前一次类似故障的记录。"
+    ],
+    [
+      "Those records helped them restore the settings on the computer that prepares data for the trip back to Earth.",
+      "借助这些记录，他们把负责打包回传数据的那台计算机恢复到了正常设置。"
+    ],
+    [
+      "On December eighth, the team started getting reports on the spacecraft's condition again.",
+      "12 月 8 日，团队重新收到了探测器的运行状况报告。"
+    ],
+    [
+      "Engineers waited until they were sure it was safe to start sending science data again.",
+      "工程师们一直等到确认安全，才让探测器恢复传送科学数据。"
+    ],
+    [
+      "On December seventeenth, they sent the command.",
+      "12 月 17 日，他们发出了指令。"
+    ],
+    [
+      "Two days later, antennas here on Earth picked up the first batch of science data.",
+      "两天后，地球上的天线接收到了恢复传输后的首批科学数据。"
+    ],
+    [
+      "Why does a single exchange take so long?",
+      "为什么一次通信往来要花这么久？"
+    ],
+    [
+      "Radio waves travel at the speed of light, but Voyager One is now just over one light-day away.",
+      "无线电波以光速传播，但旅行者一号现在距离地球已超过一光日。"
+    ],
+    [
+      "That means each half of the trip takes a little more than twenty-four hours.",
+      "也就是说，信号单程就要走 24 个多小时。"
+    ],
+    [
+      "And what makes those measurements worth the wait?",
+      "那这些观测数据为什么值得等待呢？"
+    ],
+    [
+      "Voyager One and its twin, Voyager Two, are the only spacecraft that have reached interstellar space.",
+      "旅行者一号和它的孪生伙伴旅行者二号，是迄今仅有的两艘进入星际空间的探测器。"
+    ],
+    [
+      "So when scientists want to know what it's like between the stars, only those two explorers can report back from the scene.",
+      "所以，科学家想知道恒星之间的环境是什么样的，只有这两位探索者能从现场发回报告。"
+    ]
+  ],
+  "cuts": [
+    0,
+    8.19304,
+    12.66475,
+    21.62326,
+    28.0295,
+    32.51863,
+    36.26921,
+    39.84316,
+    45.20417,
+    51.72425,
+    59.43771,
+    65.62467,
+    71.81479,
+    75.48591,
+    81.25788,
+    84.50624,
+    92.01462,
+    97.49571,
+    100.6805,
+    108.568
+  ],
+  "duration": 116.99971,
+  "voice": "af_heart",
+  "quiz": [
+    [
+      7,
+      "What could engineers still pick up during the problem?",
+      "故障期间，工程师还能接收到什么？",
+      [
+        "A report on the spacecraft's condition.",
+        "A radio signal.",
+        "New science data."
+      ],
+      1,
+      "听到 pick up a radio signal，说明当时仍然能接收到无线电信号。"
+    ],
+    [
+      9,
+      "Where did the engineers look for clues?",
+      "工程师从哪里寻找线索？",
+      [
+        "Records from an earlier problem.",
+        "A new set of science measurements.",
+        "A message from Voyager Two."
+      ],
+      0,
+      "turned to records 表示查阅记录，后面的 forty-five years ago 点明了时间。"
+    ],
+    [
+      17,
+      "Why does a reply take about two days?",
+      "为什么大约两天才能收到回复？",
+      [
+        "The team sends messages only on Mondays.",
+        "The spacecraft stores every reply for a day.",
+        "Each leg of the trip takes more than a day."
+      ],
+      2,
+      "each half of the trip 指单程。指令和回复各要走一天多。"
+    ]
+  ]
+}

@@ -1,0 +1,47 @@
+be|Our suppliers {are/is/am} local.|The invoice {is/are/am} overdue.
+third|The courier {collects/collect/collecting} parcels daily.|Our app {sends/send/sending} a reminder every week.
+there|There {are/is/was} several errors in this file.|There {is/are/were} a new deadline.
+other|We tested two designs. One worked and {the other/the others/others} failed.|There are two bids. One is local and {the other/the others/others} is from abroad.
+some|Can you send us {some/many/an} feedback?|We ordered {some/a few/many} new equipment.
+ing|The team is {testing/test/tested} the new site now.|Two managers {are/is/am} talking at the moment.
+article|We need {an/a/many} honest answer.|He works for {a/an/many} European company.
+at|The interview starts {at/in/on} noon.|Please join the call {at/in/on} nine.
+plural|Our office has three {branches/branch/branchs}.|Two {companies/company/companys} submitted bids.
+freq|She {usually reviews/usually review/usually reviewing} orders at noon.|Our prices {are often/is often/often be} lower in May.
+modal|We must {reduce/reduced/reducing} costs.|He could {join/joins/joined} the call.
+parallel|We reviewed the draft and {sent/send/sending} it yesterday.|The system checks the order and {prints/print/printing} a label.
+past|The team {launched/launch/launching} the site yesterday.|We {closed/close/closing} the deal last week.
+inf|They agreed {to pay/paying/paid} in advance.|I hope {to finish/finishing/finished} before the deadline.
+compare|Sales are {higher/high/highest} than last quarter.|This design is {more effective/most effective/effective} than the old one.
+because|We issued a refund {because/because of/due to} the package was damaged.|I called {because/because of/despite} I needed approval.
+ask|She asked the vendor {to confirm/confirming/confirmed} the quote.|We asked the client {not to sign/not signing/not signed} yet.
+pastperfect|By noon the buyer had {withdrawn/withdrew/withdraw} the offer.|Before the meeting began, we had {made/make/making} a decision.
+pastcont|We {were/was/are} testing the form when it crashed.|The new hire was {taking/took/takes} notes when I walked in.
+irregular|They {sold/sell/solded} fifty units yesterday.|Our client {chose/chosen/choose} the blue version last week.
+double|The designer showed {them/they/their} the prototype.|The bank offered {us/our/we} a loan.
+look|The new logo looks {like/likes/liked} a leaf.|This proposal looks {promising/promisingly/promise}.
+time|We will pay once the package {arrives/will arrive/arriving}.|I will send the file after she {reviews/will review/reviewing} it.
+used|Our store used to {close/closed/closing} early.|This team used to {handle/handled/handling} returns.
+indirect|Do you know {when the pilot starts/when does the pilot start/when the pilot start}?|The client asked {how much it cost/how much did it cost/how much it costing}.
+prepger|We cut costs by {sharing/share/shared} an office.|Please check the totals before {submitting/submitted/submit} the form.
+relative|The client {who/which/where} called yesterday is here.|The report {that/who/where} explains the loss is ready.
+perfect|We have {sent/send/sending} the revised offer.|She {has/have/is} managed this account for years.
+super|This is the {largest/larger/large} order of the year.|That was the {most expensive/more expensive/expensive most} option of all.
+if|If the client {agrees/will agree/agreeing}, we will begin.|If sales {rise/will rise/rising}, we will expand.
+gerund|{Testing/Test/Tests} the site takes two days.|Checking each field {reduces/reduce/reducing} errors.
+passive|All returns must {be approved/approved/approving} by a manager.|The issue was {reported/report/reporting} yesterday.
+although|{Although/Despite/In spite of} costs rose, prices stayed flat.|{Although/Despite/In spite of} the offer was generous, she declined.
+suggest|We recommend that the supplier {replace/replaces/replacing} the part.|The panel proposed that the trial {be/is/being} extended.
+what|{What/That/It} we promised was a full refund.|{What/That/It} the buyer needs is more time.
+inversion|{Had/Did/Have} we waited, we would have missed the deadline.|Had sales {fallen/fell/fall}, we might have closed.
+having|Having {signed/sign/signing} the deal, we celebrated.|Having {spoken/spoke/speak} to the vendor, I changed the order.
+thirdif|If we had tested earlier, we might have {found/find/finding} the bug.|If she {had/has/would} called, I would have joined.
+themore|The larger the order, the {lower/low/lowest} the unit price.|The longer we wait, the {more/most/much} it will cost.
+on|The logo is printed {on/into/through} the box.|Your notes are {on/onto/into} my desk.
+present|Our stores {open/opens/opening} at ten every day.|I {check/checks/checking} my inbox every morning.
+so|Demand grew, {so/unless/although} we hired more staff.|The file was too large, {so/unless/although} I sent a link.
+few|We need a {little/few/many} more time.|I have a {few/little/much} suggestions.
+that|They confirmed that {the shipment was late/was the shipment late/the shipment late was}.|We heard that {the bid was accepted/was the bid accepted/the bid accepted was}.
+prep|Please share the link with {us/we/our}.|The client asked for {her/she/hers}.
+noun|The client requested a {refund/refundable/refunded}.|We need written {approval/approve/approved}.
+adj|The team worked {efficiently/efficient/efficiency}.|The final report was {accurate/accurately/accuracy}.

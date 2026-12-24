@@ -1,0 +1,25 @@
+EchoTrail uses the following browser-local components.
+
+English speech recognition
+Vosk small English US 0.15, Copyright 2020 Alpha Cephei Inc.
+https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
+Original model data, stored as individually gzip-compressed files.
+vosk-browser 0.0.8 by Ciaran O'Reilly and contributors
+https://github.com/ccoreilly/vosk-browser
+Apache License 2.0 (Apache-2.0.txt). The recognition worker is adapted for
+in-memory loading, packaged model assets, final response signalling and no PCM logs.
+
+English to Simplified Chinese
+Mozilla Firefox Translations en to zh-Hans model, version 2.2, from the Mozilla
+Remote Settings translations-models collection. Model split for web delivery.
+https://github.com/mozilla/firefox-translations-models
+Bergamot Translator by the BrowserMT contributors, npm package 0.4.9
+https://github.com/browsermt/bergamot-translator
+Mozilla Public License 2.0 (MPL-2.0.txt). Worker sources are distributed alongside
+the application. The translator-worker.js loader uses buffered WebAssembly loading
+for static servers with differing content types. Upstream source code is available
+from the above repository and https://www.npmjs.com/package/@browsermt/bergamot-translator/v/0.4.9 .
+
+MP4Box.js 2.6.0 by GPAC and contributors
+https://github.com/gpac/mp4box.js
+Bundled as an ES module. BSD-3-Clause (mp4box-license.txt).

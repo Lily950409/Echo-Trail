@@ -1,0 +1,85 @@
+/* Give a word and its timestamp independent touch targets. */
+.wordSource .tapWord {
+  display:inline; vertical-align:baseline; font:inherit; letter-spacing:inherit; color:inherit;
+  padding:0; border-radius:3px; white-space:normal; overflow-wrap:anywhere; user-select:text;
+}
+.wordSource .tapWord.etGrammar {color:#91431e}
+.wordSource .tapWord.etIdiom {color:#125a4d}
+.wordSource .tapWord:hover,.wordSource .tapWord:focus-visible {background:#cfe5e8;color:#153b4c;box-shadow:0 0 0 2px #cfe5e8}
+.copyTools,.newsTools,.archiveBar,.subOptions,.stripNav {display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.copyTools {display:inline-flex;gap:0;font:500 14px/1.45 Arial,"Microsoft YaHei",sans-serif;white-space:nowrap}
+.copyTools button,.archiveBar button,#hideSubs {font-size:14px;font-weight:600;color:var(--dark);min-height:34px;gap:5px}
+.copyTools button+button:before {content:"";margin:0 5px 0 10px;height:14px;border-left:1px solid #becbce}
+.copyTools button:hover,#hideSubs:hover,.archiveBar button:hover {text-decoration:underline;text-underline-offset:4px}
+.copyTools button[data-copied]:after {content:"✓";color:#16715e}
+.manualCopy textarea {min-height:40vh;margin-top:15px}
+#wordBox .pronounce {flex-wrap:wrap}
+.subtitle .copyTools {margin-left:4px}
+#officePod .pcGrid {grid-template-columns:minmax(0,1.23fr) minmax(350px,1fr);gap:clamp(24px,3.4vw,54px)}
+#officePod .pcMast {margin-bottom:18px}
+#officePod .pcInfo h1 {font-size:clamp(34px,3.6vw,56px)}
+#officePod.etStudy .pcInfo h1 {font-size:clamp(24px,2.5vw,38px)}
+#officePod .pcLead {gap:clamp(18px,2vw,32px)}
+#officePod .pcPlayer {padding-top:14px}
+#officePod .pcPrompt {padding:16px 21px}
+#officePod .pcPrompt p {margin:5px 0}
+#officePod #pcPanel {padding:16px 0}
+#pcTranscript {min-width:0;border-left:1px solid var(--border);padding-left:clamp(18px,2.25vw,38px);position:sticky;top:18px}
+#pcTranscript [hidden],.archiveBar [hidden] {display:none!important}
+#pcTranscript .pcSideHead {padding-bottom:8px;flex-wrap:wrap;gap:6px}
+.subOptions {font-size:14px;color:var(--dark);gap:16px}
+.subOptions input {vertical-align:middle;accent-color:var(--green);margin:0 3px 2px 0}
+.subOptions label {cursor:pointer}
+#hideSubs {margin-left:auto}
+#blindHint {padding:40px 16px;background:var(--mint);text-align:center;color:var(--dark);margin-top:12px;border-radius:12px}
+#subBody p {margin:6px 0 12px;font-size:14px;color:var(--muted)}
+#subScroll {height:clamp(300px,56vh,555px);max-height:calc(100dvh - 160px);overflow-y:auto;position:relative;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#9eb7c0 transparent;border-block:1px solid var(--border)}
+.subRow {display:flex;gap:14px;align-items:start;padding:14px 12px;border-left:3px solid transparent;font:20px/1.48 var(--serif)}
+.subRow+.subRow {border-top:1px solid var(--border)}
+.subRow[aria-current] {background:#e5eef1;border-left-color:var(--green);color:#153745}
+.subRow>div {min-width:0}
+.subTime {display:flex;flex-direction:column;align-items:start;gap:1px;min-width:43px;font:600 14px/1.55 Nunito,Arial,sans-serif;color:var(--dark)}
+.subTime time,.cue time {font:14px/1.5 Arial,sans-serif;color:var(--muted);font-variant-numeric:tabular-nums}
+.subWrite {font:500 14px/1.4 Arial,sans-serif;color:var(--dark);min-width:32px;min-height:34px;margin-left:auto}
+.subTime:hover time,.subWrite:hover,.cue button:hover time {color:#183b4f;text-decoration:underline}
+.subRow small {display:none;font:15px/1.6 Arial,sans-serif;color:#525f64;margin-top:6px}
+.dual .subRow small {display:block}
+#pcShelf {border:0;border-top:1px solid var(--border);padding:18px 0 0;margin-top:18px}
+#pcShelf .pcSideHead {justify-content:flex-start;padding-bottom:6px}
+.stripNav {margin-left:auto;gap:8px}
+.stripNav button {border:1px solid #c1cdd1;width:35px;height:35px}
+#pcList {display:flex;gap:12px;position:relative;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:#adc0c6 transparent;padding:4px 0 12px}
+#pcList .pcEpisode {flex:0 0 clamp(282px,27vw,385px);border:1px solid var(--border);border-radius:12px;padding:14px;gap:14px;scroll-snap-align:start}
+#pcList .pcEpisode[aria-current] {border-color:#6b95a3;background:var(--mint)}
+#pcList .pcCover {width:22%;flex-shrink:0}
+#pcList .pcEpisode b {font-size:20px}
+#pcList .pcEpisode:focus-visible {outline-offset:-3px}
+.archiveBar {margin:16px 0;gap:10px;color:var(--dark);font-weight:600}
+#newsArchive {width:auto;max-width:min(420px,68%);min-width:0;flex-shrink:1;padding:7px 26px 7px 11px;font-size:15px;line-height:1.5;text-overflow:ellipsis;background:var(--mint);border:1px solid #c6d6db;border-radius:8px;color:var(--dark)}
+.newsTools {margin:10px 0 0;gap:6px 18px}
+.newsTools .voiceChoice {margin:0}
+.newsStudy .pcQuote {display:flex;min-width:0}
+.cue button[data-cue] {min-width:48px;min-height:34px}
+.cue>span,.pcQuote>span {min-width:0}
+.resultcount:has(.copyTools) {flex-wrap:wrap}
+@media(max-width:1000px){
+  #officePod .pcGrid {grid-template-columns:minmax(0,1fr);gap:10px}
+  #pcTranscript {position:static;padding:16px 0 0;border:0;border-top:1px solid var(--border)}
+  #subScroll {height:48dvh}
+  #officePod .pcListJump {display:inline-flex}
+}
+@media(max-width:760px){
+  #officePod .pcInfo h1 {font-size:clamp(25px,6.7vw,38px)}
+  #officePod .pcLead {gap:14px}
+  #officePod .pcPrompt {padding:12px 16px}
+  #officePod #pcPanel {padding:10px 0}
+  #officePod .pcMode {font-size:clamp(12px,3.5vw,15px)}
+  .subRow {font-size:18px;gap:7px;padding:12px 6px}
+  #pcList .pcEpisode {flex-basis:88%}
+  .archiveBar {margin:10px 0;font-size:14px;gap:7px}
+  #newsArchive {flex:1;max-width:100%;font-size:14px}
+  .newsPage .plate {display:none}
+  .newsPage .edition {display:block}
+  .subtitle .copyTools {margin:0}
+  #pcTranscript .pcSideHead h2,#pcShelf .pcSideHead h2 {font-size:21px}
+}
